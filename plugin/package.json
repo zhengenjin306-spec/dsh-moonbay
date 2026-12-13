@@ -1,0 +1,10 @@
+{
+  "name": "dsh-nest-chat",
+  "version": "0.2.0",
+  "private": true,
+  "description": "月湾 · 本地家庭主页、会话房间与多 AI 小窝",
+  "type": "module",
+  "files": ["host.mjs", "home.mjs", "store.mjs", "media.mjs", "turn-link.mjs", "onebot.mjs", "qq-settings.mjs", "client.js", "cordis.patch.yml"],
+  "exports": { ".": "./host.mjs", "./client": "./client.js", "./package.json": "./package.json" },
+  "dsh": { "manifestVersion": 1, "bundle": { "patch": "./cordis.patch.yml" }, "client": { "platform": "web" } }
+}
